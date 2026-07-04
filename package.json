@@ -1,0 +1,17 @@
+{
+  "name": "bianca-agent",
+  "version": "1.0.0",
+  "description": "Agente de IA Bianca - Autonomia do Sono de Bebês via WhatsApp Business (Cloud API) + Claude Fable 5",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.5"
+  }
+}
